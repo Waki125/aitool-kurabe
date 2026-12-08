@@ -94,9 +94,10 @@ a.card:hover{border-color:var(--accent);box-shadow:0 4px 18px rgba(12,59,46,.10)
 .card h3{margin:0 0 8px;font-size:1.1rem;line-height:1.5}
 .card p{margin:0;color:var(--muted);font-size:.93rem}
 .card .thumb{
-  height:10px;border-radius:6px;background:var(--accent);
+  height:110px;background:#dcefe6;overflow:hidden;line-height:0;
   margin:-20px -20px 16px;border-radius:var(--radius) var(--radius) 0 0;
 }
+.card .thumb svg{width:100%;height:100%;display:block}
 .card .thumb.t-voice{background:#3d8bfd}
 .card .thumb.t-video{background:var(--accent)}
 .badge{
@@ -204,4 +205,46 @@ details.faq p{margin:10px 0 0}
     display:block;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:2px;
   }
   table.compare td.tool::before{display:none}
+}
+
+/* ---------- official links & visuals ---------- */
+.official-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--green);color:#fff;text-decoration:none;font-weight:700;
+  padding:9px 18px;border-radius:999px;font-size:.92rem;margin:0 0 8px;
+}
+.official-btn:hover{background:var(--green-2);color:#fff}
+.official-btn::after{content:"↗";font-size:.85em}
+.tool-link{
+  display:inline-block;font-size:.78rem;font-weight:700;
+  color:var(--accent);text-decoration:none;margin-top:2px;white-space:nowrap;
+}
+.tool-link:hover{text-decoration:underline}
+.hero-visual{
+  margin:22px 0 6px;border-radius:var(--radius);overflow:hidden;
+  height:190px;line-height:0;
+}
+.hero-visual svg{width:100%;height:100%;display:block}
+.cat-icon{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:50%;
+  background:var(--accent-soft);margin-bottom:12px;
+}
+.steps-flow{display:flex;gap:10px;align-items:stretch;margin:24px 0}
+.step-box{
+  flex:1;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px 18px;
+}
+.step-box .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;
+  background:var(--green);color:#fff;font-weight:800;margin-bottom:8px;
+}
+.step-box h3{margin:0 0 6px;font-size:1rem}
+.step-box p{margin:0;font-size:.9rem;color:var(--muted)}
+.step-arrow{align-self:center;color:var(--accent);font-weight:800;font-size:1.2rem}
+@media (max-width:640px){
+  .hero-visual{height:130px}
+  .steps-flow{flex-direction:column}
+  .step-arrow{transform:rotate(90deg);margin:0 auto}
 }
